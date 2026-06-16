@@ -1,0 +1,17 @@
+{
+  "plugin.name": "人事情報照会",
+  "config.unitField": "部署フィールド",
+  "config.nameField": "氏名フィールド",
+  "config.statusField": "ステータスフィールド",
+  "config.customPrompt": "未検出時のカスタムメッセージ",
+  "config.customPromptPlaceholder": "例：この人事ファイルはここで管理されていません",
+  "config.selectBase": "ベースを選択",
+  "config.selectField": "フィールドを選択",
+  "config.noField": "利用可能なフィールドがありません",
+  "view.bothEmpty": "部署を選択し、氏名を入力してください",
+  "view.unitEmpty": "部署を選択してください",
+  "view.nameEmpty": "氏名を入力してください",
+  "view.noRecord": "この人事ファイルはここで管理されていません",
+  "view.status": "現在のステータス",
+  "view.loading": "検索中..."
+}

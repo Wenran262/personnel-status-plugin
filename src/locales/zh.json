@@ -1,0 +1,19 @@
+{
+  "plugin.name": "人员状态查询",
+  "config.unitField": "单位字段",
+  "config.nameField": "档案名称（姓名）字段",
+  "config.statusField": "状态字段",
+  "config.customPrompt": "未找到记录时提示语",
+  "config.customPromptPlaceholder": "例如：档案不在此处管理",
+  "config.selectBase": "选择多维表格",
+  "config.selectField": "请选择字段",
+  "config.noField": "无可用字段",
+  "view.bothEmpty": "请选择单位和填写姓名",
+  "view.unitEmpty": "请选择单位",
+  "view.nameEmpty": "请填写姓名",
+  "view.noRecord": "档案不在此处管理",
+  "view.status": "当前状态",
+  "view.loading": "查询中...",
+  "state.create": "请先配置字段映射",
+  "state.configNeeded": "请完成配置"
+}

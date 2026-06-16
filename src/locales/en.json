@@ -1,0 +1,19 @@
+{
+  "plugin.name": "Personnel Status",
+  "config.unitField": "Department Field",
+  "config.nameField": "Name Field",
+  "config.statusField": "Status Field",
+  "config.customPrompt": "Not Found Prompt",
+  "config.customPromptPlaceholder": "e.g.: Personnel file not managed here",
+  "config.selectBase": "Select Base",
+  "config.selectField": "Select Field",
+  "config.noField": "No available fields",
+  "view.bothEmpty": "Please select department and enter name",
+  "view.unitEmpty": "Please select department",
+  "view.nameEmpty": "Please enter name",
+  "view.noRecord": "Personnel file not managed here",
+  "view.status": "Current Status",
+  "view.loading": "Querying...",
+  "state.create": "Please configure field mapping first",
+  "state.configNeeded": "Configuration needed"
+}
